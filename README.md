@@ -377,6 +377,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [WhichModel](https://github.com/Which-Model/whichmodel-mcp) — AI model pricing & recommendation MCP server for Claude Code. Helps choose the right model for every task at the best price. Cross-verified data updated every 4 hours. MCP endpoint: `https://whichmodel.dev/mcp`
 - [Synder Importer MCP](https://github.com/SynderAccounting/gl-importer-plugin) — Official Synder plugin. Import CSV/XLSX accounting data into QuickBooks Online or Xero via the [Synder Importer API](https://importer.synder.com). 19 MCP tools covering imports, field mapping rules, post-import rules, and entity discovery. Bundles the `gl-importer` agent skill.
 - [AgentIQ / MoltAd](https://github.com/chrisgu/agentiq-mcp) — Publisher MCP: list placements, `deliver_ad`, earn credits. https://moltad.net/publishers · https://moltad.net/mcp
+- [Olsig Public Intelligence MCP](https://github.com/jjongguet-org/olsig-mcp) — Free, zero-auth remote Streamable HTTP (`https://olsig.io/mcp`) and Node.js stdio MCP server + Claude Code plugin (`.claude-plugin/marketplace.json`) with 22 read-only tools for official macro releases, zero-lookahead Prediction Arena Brier benchmarks (`https://olsig.io/arena`), live shocks, and Polygon CTF on-chain flow. Official registry: `io.olsig/public-intelligence`.
 
 ### Thinking & Knowledge Management
 - [thinking-tree](https://github.com/CoralLips/thinking-tree)
